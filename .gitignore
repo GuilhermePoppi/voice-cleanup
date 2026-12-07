@@ -1,0 +1,8 @@
+.venv/
+bin/
+models/
+__pycache__/
+*.wav
+*.mp4
+*.mov
+*_clean/
